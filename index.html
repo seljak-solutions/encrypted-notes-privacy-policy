@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Encrypted Notes</title>
+    <script>
+        (function () {
+            var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+            var supported = { de: 'privacy-de.html', ru: 'privacy-ru.html', en: 'privacy-en.html' };
+            var target = supported[lang];
+            if (target) {
+                window.location.replace(target);
+            }
+        })();
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 480px;
+            width: 100%;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 1.8em;
+            margin-bottom: 8px;
+        }
+
+        p.subtitle {
+            color: #666;
+            margin-bottom: 28px;
+        }
+
+        .lang-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .lang-list a {
+            display: block;
+            padding: 14px 20px;
+            border-radius: 8px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.15s ease;
+        }
+
+        .lang-list a:hover {
+            background-color: #2c81ba;
+        }
+
+        footer {
+            margin-top: 28px;
+            font-size: 0.85em;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Encrypted Notes</h1>
+        <p class="subtitle">Privacy Policy / Datenschutzerklärung / Политика конфиденциальности</p>
+        <ul class="lang-list">
+            <li><a href="privacy-en.html">English</a></li>
+            <li><a href="privacy-de.html">Deutsch</a></li>
+            <li><a href="privacy-ru.html">Русский</a></li>
+        </ul>
+        <footer>You will be redirected automatically based on your browser language.</footer>
+    </div>
+</body>
+</html>
